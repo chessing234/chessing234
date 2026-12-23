@@ -7,15 +7,6 @@ I’m a student and programmer in Mumbai. I go by Chessing234 on GitHub. I teach
 
 More about me is on my [website](https://chessing234.github.io/). If you’d like to collaborate, you can reach me on [X](https://x.com/chessing234) or by [email](mailto:takshkothari09@gmail.com).
 
-#### Building
-
-- **[T.U.R.A. Coding Book](https://github.com/T-U-R-A/tura-coding-book)** [![GitHub stars](https://img.shields.io/github/stars/T-U-R-A/tura-coding-book?style=flat&color=gold)](https://github.com/T-U-R-A/tura-coding-book) - Free competitive programming book with explanations and worked solutions for the CSES Problem Set.
-- **[W Agent](https://github.com/chessing234/w-agent)** [![GitHub stars](https://img.shields.io/github/stars/chessing234/w-agent?style=flat&color=gold)](https://github.com/chessing234/w-agent) - Self-hosted WhatsApp AI agent with searchable context, an approval outbox, and MCP.
-- **[Collatz](https://github.com/chessing234/collatz)** [![GitHub stars](https://img.shields.io/github/stars/chessing234/collatz?style=flat&color=gold)](https://github.com/chessing234/collatz) - Lean lab for the Collatz conjecture, with verified partial results, computational experiments, and literature notes.
-- **[CIE A Level Economics](https://github.com/chessing234/cie-alevel-eco-book)** [![GitHub stars](https://img.shields.io/github/stars/chessing234/cie-alevel-eco-book?style=flat&color=gold)](https://github.com/chessing234/cie-alevel-eco-book) - Open textbook for the Cambridge International AS and A Level Economics syllabus.
-- **[horse.js](https://github.com/chessing234/horse.js)** [![GitHub stars](https://img.shields.io/github/stars/chessing234/horse.js?style=flat&color=gold)](https://github.com/chessing234/horse.js) - A horse that follows your cursor and jumps over text, inspired by oneko.js.
-- **[shred-cli](https://github.com/chessing234/shred-cli)** [![GitHub stars](https://img.shields.io/github/stars/chessing234/shred-cli?style=flat&color=gold)](https://github.com/chessing234/shred-cli) - CLI daemon that plays guitar arpeggios at your typing speed.
-
 #### Contributing to
 
 - **[Bitchat](https://github.com/permissionlesstech/bitchat)** [![GitHub stars](https://img.shields.io/github/stars/permissionlesstech/bitchat?style=flat&color=gold)](https://github.com/permissionlesstech/bitchat) - Developer and reviewer on the encrypted Bluetooth mesh messenger. File-transfer, fragment, hex, and rate-limit fixes.
@@ -37,3 +28,13 @@ More about me is on my [website](https://chessing234.github.io/). If you’d lik
 - **[Omacut](https://github.com/omacom/omacut)** [![GitHub stars](https://img.shields.io/github/stars/omacom/omacut?style=flat&color=gold)](https://github.com/omacom/omacut) - Playback across cuts, playhead PNG export, WebM open, and trim-bar times past 60 minutes.
 - **[Omareel](https://github.com/omacom/omareel)** [![GitHub stars](https://img.shields.io/github/stars/omacom/omareel?style=flat&color=gold)](https://github.com/omacom/omareel) - Camera fragment flush, keystroke layout handling, VA-API capture errors, and self-view shape.
 - **[PEFT](https://github.com/huggingface/peft)** [![GitHub stars](https://img.shields.io/github/stars/huggingface/peft?style=flat&color=gold)](https://github.com/huggingface/peft) - Conv unmerge bias divide, SVDQuantLinear repr, and DARE rescaling in random pruning.
+
+#### Building
+
+- **[SPOI Resources](https://github.com/spoi-org/resources)** [![GitHub stars](https://img.shields.io/github/stars/spoi-org/resources?style=flat&color=gold)](https://github.com/spoi-org/resources) - Competitive programming notes and CSES editorials for [Shortest Path to IOI](https://resources.spoi.org.in/).
+- **[T.U.R.A. Coding Book](https://github.com/T-U-R-A/tura-coding-book)** [![GitHub stars](https://img.shields.io/github/stars/T-U-R-A/tura-coding-book?style=flat&color=gold)](https://github.com/T-U-R-A/tura-coding-book) - Free competitive programming book with explanations and worked solutions for the CSES Problem Set.
+- **[W Agent](https://github.com/chessing234/w-agent)** [![GitHub stars](https://img.shields.io/github/stars/chessing234/w-agent?style=flat&color=gold)](https://github.com/chessing234/w-agent) - Self-hosted WhatsApp AI agent with searchable context, an approval outbox, and MCP.
+- **[Collatz](https://github.com/chessing234/collatz)** [![GitHub stars](https://img.shields.io/github/stars/chessing234/collatz?style=flat&color=gold)](https://github.com/chessing234/collatz) - Lean lab for the Collatz conjecture, with verified partial results, computational experiments, and literature notes.
+- **[CIE A Level Economics](https://github.com/chessing234/cie-alevel-eco-book)** [![GitHub stars](https://img.shields.io/github/stars/chessing234/cie-alevel-eco-book?style=flat&color=gold)](https://github.com/chessing234/cie-alevel-eco-book) - Open textbook for the Cambridge International AS and A Level Economics syllabus.
+- **[horse.js](https://github.com/chessing234/horse.js)** [![GitHub stars](https://img.shields.io/github/stars/chessing234/horse.js?style=flat&color=gold)](https://github.com/chessing234/horse.js) - A horse that follows your cursor and jumps over text, inspired by oneko.js.
+- **[shred-cli](https://github.com/chessing234/shred-cli)** [![GitHub stars](https://img.shields.io/github/stars/chessing234/shred-cli?style=flat&color=gold)](https://github.com/chessing234/shred-cli) - CLI daemon that plays guitar arpeggios at your typing speed.
