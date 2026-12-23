@@ -2,7 +2,7 @@
 
 I’m Taksh Kothari, a student and programmer in Mumbai. I go by [Chessing234](https://github.com/Chessing234) on GitHub. I teach computer science and raise funds for education in Palghar. I also work on open-source software, language-model memory, and mathematics in Lean.
 
-[taksh@mit.edu](mailto:taksh@mit.edu) · [takshkothari09@gmail.com](mailto:takshkothari09@gmail.com) · [GitHub](https://github.com/Chessing234) · [LinkedIn](https://www.linkedin.com/in/chessing234/) · [X](https://x.com/chessing234) · [ORCID](https://orcid.org/0009-0003-7032-5740) · [Instagram](https://www.instagram.com/chessing234/) · [Mathstodon](https://mathstodon.xyz/@taksh) · [Zulip](https://zulip.sair.foundation/#user/473) · [Plain-text profile](https://chessing234.github.io/llms.txt)
+[Website](https://chessing234.github.io/) · [taksh@mit.edu](mailto:taksh@mit.edu) · [takshkothari09@gmail.com](mailto:takshkothari09@gmail.com) · [GitHub](https://github.com/Chessing234) · [LinkedIn](https://www.linkedin.com/in/chessing234/) · [X](https://x.com/chessing234) · [ORCID](https://orcid.org/0009-0003-7032-5740) · [Instagram](https://www.instagram.com/chessing234/) · [Mathstodon](https://mathstodon.xyz/@taksh) · [Zulip](https://zulip.sair.foundation/#user/473) · [Plain-text profile](https://chessing234.github.io/llms.txt)
 
 ## Teaching & fundraising
 
